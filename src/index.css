@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+.title-bold {
+  font-size: 1.125rem; /* 18px */
+  font-weight: 700;
+}
+
+.pedagogical-markdown-content h1 {
+  font-size: 1.5rem;
+  font-weight: 900;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+  color: #1e293b;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.5rem;
+}
+
+.pedagogical-markdown-content h2 {
+  font-size: 1.125rem;
+  font-weight: 800;
+  margin-top: 1.25rem;
+  margin-bottom: 0.75rem;
+  color: #1e293b;
+}
+
+.pedagogical-markdown-content p {
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.pedagogical-markdown-content ul {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+  list-style-type: disc;
+  font-size: 0.875rem;
+}
+
+.pedagogical-markdown-content li {
+  margin-bottom: 0.5rem;
+}
+
+.pedagogical-markdown-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+  font-size: 0.8125rem;
+}
+
+.pedagogical-markdown-content th {
+  background-color: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  padding: 0.5rem;
+  text-align: left;
+  font-weight: 700;
+}
+
+.pedagogical-markdown-content td {
+  border: 1px solid #cbd5e1;
+  padding: 0.5rem;
+}
